@@ -487,7 +487,11 @@ class RepositoryQueueTests(unittest.TestCase):
             if day.weekday() >= 5:
                 self.assertEqual(selected.status, "outside_schedule")
                 continue
-            self.assertEqual(selected.status, "due")
+            if selected.status == "already_published":
+                self.assertEqual(selected.post[1]["status"], "published")
+                self.assertTrue(publisher.valid_receipt(selected.receipt_url))
+            else:
+                self.assertEqual(selected.status, "due")
             self.assertEqual(selected.post[1]["date"], str(day))
             remaining.remove(selected.post)
         self.assertEqual(remaining, [])
