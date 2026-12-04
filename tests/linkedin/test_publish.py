@@ -463,7 +463,7 @@ class RepositoryQueueTests(unittest.TestCase):
         ])
 
     def test_prepared_next_four_weeks_cover_every_weekday_exactly_once(self):
-        start, end = date(2026, 11, 23), date(2026, 12, 18)
+        start, end = date(2026, 12, 7), date(2027, 1, 1)
         expected = [start + timedelta(days=n) for n in range((end - start).days + 1)
                     if (start + timedelta(days=n)).weekday() < 5]
         prepared = [p for p in self.posts if start <= date.fromisoformat(p[1]["date"]) <= end]
@@ -479,7 +479,7 @@ class RepositoryQueueTests(unittest.TestCase):
     def test_prepared_queue_can_publish_in_order_without_empty_weekday_slots(self):
         # Replay only this window, treating a confirmed receipt as each day's
         # outcome. Existing older records are already reconciled separately.
-        start, end = date(2026, 11, 23), date(2026, 12, 18)
+        start, end = date(2026, 12, 7), date(2027, 1, 1)
         remaining = [p for p in self.posts if start <= date.fromisoformat(p[1]["date"]) <= end]
         for offset in range((end - start).days + 1):
             day = start + timedelta(days=offset)

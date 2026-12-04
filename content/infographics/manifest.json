@@ -5,7 +5,7 @@
   "inputs": {
     "renderer": {
       "path": "tools/linkedin_infographics.py",
-      "sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7"
+      "sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9"
     },
     "fonts": {
       "tools/fonts/IBMPlexMono-Medium.ttf": "0bede3debdea8488bbb927f8f0650d915073209734a67fe8cd5a3320b572511c",
@@ -124,9 +124,9 @@
         "bring_in": "Failed dependency + remaining evidence",
         "leave_with": "Bounded fallback + stop condition"
       },
-      "sha256": "4a28946967b320f2558a29a091cc9935d1401fd5160ff949157b6a4b03492013",
+      "sha256": "52d660f007d37b3764d6f93219adebea00a0b0a2ddbc36767f412e4da417c51e",
       "spec_sha256": "a72c219f303b0d9cc5fd5bfc55c8a142870705dbf1f24528a596453d1f01d627",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -140,9 +140,9 @@
         "bring_in": "Data lineage + retention obligations",
         "leave_with": "Deletion route + verification record"
       },
-      "sha256": "c9d90d3c55b04ba1da324ec60234fedb4e90b2aa28af74f9a8ca0a3ed7d7faa8",
+      "sha256": "e346b917224342a042c4693ab4d0ee017378eb152f8d7b45344bde6c8d22b426",
       "spec_sha256": "cb964a862613b567f1559cce2584be8ef139e2917a7e4e84975398c547a91db6",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -156,9 +156,9 @@
         "bring_in": "Business question + competing queries",
         "leave_with": "Shared metric definition + owner"
       },
-      "sha256": "8d6022c63287edc7e5bfe6a0b85b1a7b725ba4642dd2f433254f6afe05f33498",
+      "sha256": "a496251963b33ee6e8a46ce0da2d75bec2fd54d6ea2c8b0a617734ec100c9bb0",
       "spec_sha256": "17a586eb8d5e7e0de1da629000a288a3685964ffb09b264a9d6cddf09a44d15b",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -172,9 +172,9 @@
         "bring_in": "Caller identity + current access policy",
         "leave_with": "Authorized reuse or explicit denial"
       },
-      "sha256": "91be83dd9fed448bbd215ff3b4fc992ae1f88266b789666234c412243052d4f8",
+      "sha256": "973fbe8d769ae07ec6cf2e7507668b9634d61edc7cf46ae144080a52923b9607",
       "spec_sha256": "99df7928b3419ace508db3101ddff8ab96b06d72f86e7af01793107000bedd69",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -188,9 +188,9 @@
         "bring_in": "Backup + dependency inventory",
         "leave_with": "Restore evidence + recovery owner"
       },
-      "sha256": "b75a88eed9cb96e1ef7a68bb0d61528c35658c1ceb131dea474be6f574da83fe",
+      "sha256": "e3e9a3d262ed18319a4387f8332cec13e37bd392e1893f778027430264d1deb4",
       "spec_sha256": "2f8e31971dd8a011888f77c572d8cc82df194a43f705ee73df2ad20d30f66e00",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -204,9 +204,9 @@
         "bring_in": "Current definition + proposed change",
         "leave_with": "Versioned contract + consumer migration"
       },
-      "sha256": "df4f61ec5098547e6050f85138a81349d8d9a94721d39bb108669712756f67ea",
+      "sha256": "44181ce545a3832d6664d7a138afa96e0fbedc9ff5deda8c99df8839d44d1a22",
       "spec_sha256": "f761e7b84949e4070da163cddbfb14e9c90cdf3e09cd8c35ee3b25002b376f5b",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -220,9 +220,9 @@
         "bring_in": "Critical workflow + known dependencies",
         "leave_with": "Dependency map + accountable owners"
       },
-      "sha256": "339db8f19e3101909479153bb700177f67cb6647c60fbb314caa646b2d5c7c78",
+      "sha256": "dd94976a4e57505d25c79d67af04581ee8bd61ce6ff11d31e3941f15ebd7e259",
       "spec_sha256": "52c956448649a26d3f17fe63b1503af38ff818a6d6b6f74883afb44df22f2220",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -236,9 +236,9 @@
         "bring_in": "User deadline + queued work",
         "leave_with": "Expiry, escalation + outcome receipt"
       },
-      "sha256": "ddfb8cfb65cb519289508b5f31ef6e0e8f2634601d5bf283e3f5221eee2d84b1",
+      "sha256": "34d7785008c72cbfff0077264467be386b3c8787d7465a2d79217041e68b007c",
       "spec_sha256": "3d850b29d45717fdd7ef13c13a8dae3d05bae5d1941fc6fe3b954c21a6c0f37d",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -252,9 +252,9 @@
         "bring_in": "Required outcome + supplier constraints",
         "leave_with": "Build-or-buy decision + tested exit"
       },
-      "sha256": "7b3746fdb385fc9ecaeed530d401c7cc67433361b95580870595f20e30f320ac",
+      "sha256": "ae954c4b1e7981f6ee607356ab2b6c260089e03e9ff14968973ab0dd1715ccff",
       "spec_sha256": "a4e3151bce72e5fe8052cf497aeea23957aa26def0e1c89c5465ab1bced810ea",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -268,9 +268,9 @@
         "bring_in": "Context, policy and observable actions",
         "leave_with": "Access-controlled investigation trail"
       },
-      "sha256": "530b6e15038b212a0dc5cb98286e5588feff44de8e1bbd37cfa0e895d4e6146a",
+      "sha256": "22574d33613d21c44096c4ad7b2bd3b97ca3e647814c079d480c73fba98f3441",
       "spec_sha256": "295613ced801ef92b1329f81a43b37128f016512a45db3dff43080109030d3de",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -284,9 +284,9 @@
         "bring_in": "Failure point + destination receipt",
         "leave_with": "Reconciliation or authorized repair"
       },
-      "sha256": "f9fcdda202b15b6f013af4199575af3514eff7a5664d431b59abcc081639f6c7",
+      "sha256": "5ad34dc41e46e7fa2d0fcf406438a8e3eef9bbd4e46a3da4c3462f5b02573a23",
       "spec_sha256": "d0e6b83e42c1e480cdec9a551729af1b2a6f6cf7007fe729b49ce2167c9e3f00",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -300,9 +300,9 @@
         "bring_in": "Platform responsibilities + dependencies",
         "leave_with": "Repeatable release + recovery path"
       },
-      "sha256": "40cef82b83ca19998791d7b6867dd02967f8fcffc6e54bf1dc91a9467f5d133e",
+      "sha256": "4fc43237054d69adbb426232f53c88ab4678598bba72099bdcabae18978d25ab",
       "spec_sha256": "c0c60e0f57aed0f257bc53deffcd68750cba56aef093df1c4fd193c67fd8f8e1",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -316,9 +316,9 @@
         "bring_in": "Shared cases + acceptance rule",
         "leave_with": "Route evidence + full delivery cost"
       },
-      "sha256": "05839ab1fa49e0aea3ef0b68df7dca8613d804c30d32bea9871e06d6a89c4a13",
+      "sha256": "9f6b3a998ed04a034bbc151c5d79b4adf949e4243b407b183f9a61efb4af7d9a",
       "spec_sha256": "e35486f9a5e0e64e76f4070b27962fc06d1dd6ad1b320ec377ecba160981aa5a",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -332,9 +332,9 @@
         "bring_in": "Available evidence + caller authority",
         "leave_with": "Ask, escalate, refuse or execute"
       },
-      "sha256": "c54fe48f502291dabff43cdcbc2ceb38d85373f430f6a60b7bd9a4638d4d1e67",
+      "sha256": "fb4a487faa0123999260b47e96fc9f7de54367108e44c337f9049d5d918d4a96",
       "spec_sha256": "ec66f5cdd235e1711399b9b12f6195e2eefa3f21ecfa0c54fb8e687570688e44",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -348,9 +348,9 @@
         "bring_in": "Written rules + human decisions",
         "leave_with": "Reusable checks + acceptance evidence"
       },
-      "sha256": "818ae9bdd8d05b5f8659716828f6917cdb8022887fa6181c2fd3c507a6b70bb4",
+      "sha256": "e0d18316f3871ad26af64b16baa34c434292e4fede3700aff27c3575cf3bf2e2",
       "spec_sha256": "ed5f298742f17f28d496b5ee2ee32d65e67fda085850e97a1ecc42b7bac48ea4",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -364,9 +364,9 @@
         "bring_in": "Release scope + permitted effects",
         "leave_with": "Stop signal + reconciliation plan"
       },
-      "sha256": "7e203228261379d735684b175a9c9c557846cbbe557ba2332f353e74c041ae7c",
+      "sha256": "daac5eac7a971c6c1e406b2ebd9851dfd83b6fe98fb3edd0b3bc68530e5d0414",
       "spec_sha256": "2c2486ca1ea6b8c9c6a5e40591f1169031d1f53b8358e01ee37b98ac578b7946",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -380,9 +380,9 @@
         "bring_in": "Charges + workload inventory",
         "leave_with": "Cost ownership + keep or retire decision"
       },
-      "sha256": "6b2acafa209f8f64b1988162f21228f5dd5500d1abfb5d6dd4ff4aadc8c67a50",
+      "sha256": "d0b8d5b6f68d4612e97a58ec4354949cfff3f418d4f40a07ce9b24db263b90c9",
       "spec_sha256": "a1b40fb5dabec10e21de85e9b3fe21de750e0e4867df5ad4c37176d20b0e57c6",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -396,9 +396,9 @@
         "bring_in": "Component contract + new context",
         "leave_with": "Revalidated authority + failure tests"
       },
-      "sha256": "cf935ce0a1b0210004e09c1d86c98f868c7bc997ce9572e661ee42afb277c047",
+      "sha256": "3ac636d3e2ebb3767c08e581da6aa4c010d53285d8fec11e261db0c2af9aedac",
       "spec_sha256": "29f669f897154d11be1c5c3b53e28175e086f399a354663ec1bca69d3be0ec8c",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -412,9 +412,9 @@
         "bring_in": "Exact proposal + human approval",
         "leave_with": "Version-bound action + refusal receipt"
       },
-      "sha256": "100ffa76a3ede3fbe69e24d2a377a6f0770afd8e7cf3b42e2255117f62eb493e",
+      "sha256": "9a7c90e405db2881545714d29bdec0be94343d7ab5ccee4126b0eb460d5d5406",
       "spec_sha256": "fff6c7076559e906d548c7ea6b4e70f672df7de9599404b8f1d42f01bed2de15",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     },
     {
@@ -428,9 +428,169 @@
         "bring_in": "Detection needs + required evidence",
         "leave_with": "Coverage test + cost owner"
       },
-      "sha256": "626ee353043b5b65e8e8ec9a559872fcb4fef15b5cb3aa5d1c48b56b8f5eba80",
+      "sha256": "ef33c71942a2f92b24164a718ae3805b38ded26c3a249ff53efa3adc1bd22b19",
       "spec_sha256": "c4ecbcfb78fede92b837df8417efbb8b7134cee0e3391f0d9b21723979c95602",
-      "renderer_sha256": "ed5df7dd6b4f847fc5af100a628d4cbeec3700cf2f77e7e6dac94c7496bda6f7",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "start-with-a-request-not-a-tool",
+      "post": "content/posts/2026-12-21-start-with-a-request-not-a-tool.md",
+      "asset": "content/images/start-with-a-request-not-a-tool.png",
+      "alt": "SHAMS map with Scope enlarged. A synthetic request sits at the center. Four dependencies connect to it: the person asking, the authoritative record, permission to see it, and the permitted result. Each connection is marked as needed. Remove one and ask whether the assistant should still answer. Evidence in: one synthetic request. Artifact out: a discovery map and permitted result. The map does not prove deployment safety.",
+      "layout": "hub",
+      "process": {
+        "focus": "scope",
+        "bring_in": "One synthetic request someone needs answered",
+        "leave_with": "Discovery map + permitted result"
+      },
+      "sha256": "fa646286859c2163a51af312ac9a8caa71409aef58ffb4e166b371deb18bde38",
+      "spec_sha256": "a31407cc25efe6750dd41682b8fe6c8d55a108646ddefd9a9edd998c78d02149",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "move-the-data-twice-on-paper",
+      "post": "content/posts/2026-12-22-move-the-data-twice-on-paper.md",
+      "asset": "content/images/move-the-data-twice-on-paper.png",
+      "alt": "SHAMS map with Anchor enlarged into a time span for one synthetic order record and two systems. Before cutover, the old system owns reads, writes and corrections while a copy proves parity. At cutover, authority moves to the new system. After cutover, reconcile any writes accepted by both systems. A coral marker marks the authority change; a code rollback does not reverse writes in the new home. Evidence in: synthetic record and both systems. Artifact out: phase table and cutover decision. This is not proof of a live migration.",
+      "layout": "span",
+      "process": {
+        "focus": "anchor",
+        "bring_in": "Synthetic order record + old and new systems",
+        "leave_with": "Phase table + cutover decision"
+      },
+      "sha256": "952210651e8b861d5fe1084d66583b447fc1f49c11c740d137db9e91f2c882f0",
+      "spec_sha256": "52203d2566c9566852b536f32238c2b4c7501df4aa9335add7094d815cf41f8f",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "an-alert-needs-an-action",
+      "post": "content/posts/2026-12-23-an-alert-needs-an-action.md",
+      "asset": "content/images/an-alert-needs-an-action.png",
+      "alt": "SHAMS map with Sustain enlarged into a decision gate. The question is whether the responder can confirm the business failure using the outcome, signal, owner and permitted action. If confirmed, follow the runbook and take only an allowed action. If inconclusive, investigate before repair. The rule beneath both paths is to prove the failure before acting. Evidence in: business failure, signal and responder. Artifact out: response contract and tested runbook. One rehearsal does not prove production coverage.",
+      "layout": "gate",
+      "process": {
+        "focus": "sustain",
+        "bring_in": "Business failure + signal + responder",
+        "leave_with": "Response contract + tested runbook"
+      },
+      "sha256": "d308bff270896d64dfaa620edc96fa2708dd05b39283b3ca0d1caf0aefe8e9ec",
+      "spec_sha256": "87cf2b0b13a91f95ca20a710d7d1609c7996169e2c109dcb02fe20ec4c61cf3c",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "give-exceptions-a-return-path",
+      "post": "content/posts/2026-12-24-give-exceptions-a-return-path.md",
+      "asset": "content/images/give-exceptions-a-return-path.png",
+      "alt": "SHAMS map with Harden enlarged into a four-row exception ledger. Each row connects a requirement to a control and proof: request to reason and owner, scope to narrow permission, expiry to a dated end, revocation to a refused write and owner record. Review the ledger before renewal. Evidence in: one synthetic exception and grant. Artifact out: revocation record and named owner. The ledger alone cannot revoke access.",
+      "layout": "ledger",
+      "process": {
+        "focus": "harden",
+        "bring_in": "One synthetic access exception + grant",
+        "leave_with": "Revocation record + named owner"
+      },
+      "sha256": "a55a3c506614a99ac14d77d65b90db56e5ecc2db1c3769b99e4d693d33c94493",
+      "spec_sha256": "58a8ed7be664025e987ce10b3d1d2a1f03204b6752542ba122d0a470d25447e9",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "make-the-interface-tell-the-truth",
+      "post": "content/posts/2026-12-25-make-the-interface-tell-the-truth.md",
+      "asset": "content/images/make-the-interface-tell-the-truth.png",
+      "alt": "SHAMS map with Anchor enlarged into a four-step successful route. A click submits the request. An accepted state records receipt, but not completion. Processing says work has started. Confirmed means the external effect has evidence and a receipt where one exists. Links name how one state leads to the next. Failure and unknown states need their own labels outside this success route. Evidence in: synthetic request and backend state contract. Artifact out: state labels and receipt rule. A sketch cannot make the backend promise true.",
+      "layout": "route",
+      "process": {
+        "focus": "anchor",
+        "bring_in": "Synthetic request + backend state contract",
+        "leave_with": "State labels + receipt rule"
+      },
+      "sha256": "1a6c5ccbf88f9609f3c69a37a8462e16ffc987e26b9626c624e67e594a9143fb",
+      "spec_sha256": "2e61cbf5e1107c923677028fffda19ead176b6a9096f026a48db2ca42cbcd1a5",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "price-the-second-pass",
+      "post": "content/posts/2026-12-28-price-the-second-pass.md",
+      "asset": "content/images/price-the-second-pass.png",
+      "alt": "SHAMS map with Measure enlarged into a gold four-row cost ledger. Each row pairs a step with an action and evidence: draft with first answer, human check with reviewer time, correction with retries, escalation with handoff. Compare two candidate paths by cost per accepted outcome. Evidence in: one narrow synthetic task and two paths. Artifact out: cost worksheet and assumptions. Synthetic results do not establish production economics.",
+      "layout": "ledger",
+      "process": {
+        "focus": "measure",
+        "bring_in": "One narrow synthetic task + two candidate paths",
+        "leave_with": "Cost worksheet + assumptions"
+      },
+      "sha256": "cda2a5fbe9c0dc7bfeae257af9220d4f707a4875991f9ae9b0489fc1dbf39650",
+      "spec_sha256": "acced0a94f3903b803a484ded609a4580f90069a3e90fcdd33cd16ce67a744dc",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "a-second-region-is-not-a-recovery-plan",
+      "post": "content/posts/2026-12-29-a-second-region-is-not-a-recovery-plan.md",
+      "asset": "content/images/a-second-region-is-not-a-recovery-plan.png",
+      "alt": "SHAMS map with Sustain enlarged into a dependency hub. One business operation sits at the center and needs four connected pieces: usable data, current identity, a traffic route, and an operator who decides when to return. A synthetic outage tests the recovery side. Evidence in: business operation and outage scenario. Artifact out: dependency map and rehearsal log. One rehearsal does not guarantee recovery from every failure.",
+      "layout": "hub",
+      "process": {
+        "focus": "sustain",
+        "bring_in": "One business operation + synthetic outage",
+        "leave_with": "Dependency map + rehearsal log"
+      },
+      "sha256": "a726ae5ddf329aa0b87c119e13c7d5b9ced3250a0474ee546c1a1f1cf5a3ba19",
+      "spec_sha256": "80d6006b4e411767a0708aad1ceefa5f225a5e5c32e5669ce20e121bcccddaab",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "a-join-can-cross-a-tenant-boundary",
+      "post": "content/posts/2026-12-30-a-join-can-cross-a-tenant-boundary.md",
+      "asset": "content/images/a-join-can-cross-a-tenant-boundary.png",
+      "alt": "SHAMS map with Harden enlarged into a decision gate. A join is evaluated using tenant key, filter location and match rule. With current tenant scope, return only the permitted tenant's rows, counts and summary. With a missing key, refuse the request rather than returning an all-tenant result. Evidence in: synthetic records for two tenants and the join query. Artifact out: join contract and negative test. One case cannot certify all paths.",
+      "layout": "gate",
+      "process": {
+        "focus": "harden",
+        "bring_in": "Synthetic records for two tenants + join query",
+        "leave_with": "Join contract + negative test"
+      },
+      "sha256": "4d52252d59edb260229d5dccc94be979ca7e6fe9df13e19c6819784377e6de47",
+      "spec_sha256": "cb559278b7b1cd3351a36b1b2b6ce73368bd09070f94ec80ce1f05b01ae93163",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "put-the-decision-in-the-calendar",
+      "post": "content/posts/2026-12-31-put-the-decision-in-the-calendar.md",
+      "asset": "content/images/put-the-decision-in-the-calendar.png",
+      "alt": "SHAMS map with Scope enlarged into two lanes for one synthetic initiative. The solid evidence lane names the accepted outcome, sets a review date and records observable proof. The dashed boundary lane marks what remains unknown: untrusted sources, missing decision owner and the cost of waiting. Both meet in a gold decision about whether to continue or repair the foundation. Evidence in: one initiative and accepted outcome. Artifact out: dated decision card and next action. The card cannot predict demand.",
+      "layout": "lanes",
+      "process": {
+        "focus": "scope",
+        "bring_in": "One synthetic initiative + accepted outcome",
+        "leave_with": "Dated decision card + next action"
+      },
+      "sha256": "5c8d779d817cc08257bd1532e03118c5543b2360b79e7debafc6e9fa8c9ef5e6",
+      "spec_sha256": "e3b82cb32654603ee32574f041c2024f5ab5076a0efc18515d67b9db6f6fd70b",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
+      "source": "content/infographics/specs.json"
+    },
+    {
+      "slug": "delegation-is-an-authority-change",
+      "post": "content/posts/2027-01-01-delegation-is-an-authority-change.md",
+      "asset": "content/images/delegation-is-an-authority-change.png",
+      "alt": "SHAMS map with Harden enlarged into two documents. The first is Agent A's approved read of a synthetic support ticket. The second proposes Agent B issuing a credit. A person's approval seal belongs only to A's read, and a dashed coral line shows that it cannot transfer to B. The action stops until B has current permission. Evidence in: ticket and approval for A. Artifact out: delegation contract and refusal result. One handoff test does not cover every route.",
+      "layout": "binding",
+      "process": {
+        "focus": "harden",
+        "bring_in": "Synthetic ticket + approval for Agent A",
+        "leave_with": "Delegation contract + refusal result"
+      },
+      "sha256": "adb2cd4c936724d0544e2402e603ae082f5bac1a9d30461633c1f9ab24985d8c",
+      "spec_sha256": "e91c1a7a055e087669017a58426d525440ed8cdcd0f482dbe6b443fcbdbb663c",
+      "renderer_sha256": "f0fc34ad50ce1ef0b9bf18a78ab61da0f20dda5cb5ffaac6f38bf8a09f28b3e9",
       "source": "content/infographics/specs.json"
     }
   ]

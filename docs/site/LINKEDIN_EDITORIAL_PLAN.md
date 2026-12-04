@@ -6,7 +6,7 @@ Khalid authorized continuing five posts per week on November 17, 2026. The publi
 
 The original October 26 to November 20 `2036` campaign and its manual receipt remain intact. `base_schedule_changes` in `content/linkedin_schedule.json` changes ordinary publishing to all five weekdays from November 23. It has no expiry date. There must be one approved, unpublished post for each intended future weekday; an active schedule alone does not supply content.
 
-The current buffer is complete through December 18: thirteen new notes and seven existing Tuesday/Thursday articles. All earlier receipts, dates and slugs are preserved. Five upcoming article bodies were tightened to remove unsupported anecdotes or claims and clarify what their exercises actually establish. Beyond this prepared buffer, the older Tuesday/Thursday queue still exists, but extra weekdays and its holiday gaps need ongoing editorial preparation. Do not describe those unprepared dates as a complete queue.
+The prepared buffer covers every weekday through January 1, 2027. The next four complete weeks, December 7 through January 1, have twenty distinct approved posts and required visuals. Ten posts and diagrams were added for December 21 through January 1; the earlier November 23 through December 18 work and all publication receipts remain intact. The ongoing Tuesday/Thursday queue continues beyond this window, while the other weekdays still need future editorial preparation. Do not describe dates beyond January 1 as a complete queue.
 
 A recurring editorial preparation task should check remote main, preserve any newly published receipt, and maintain at least the next four complete weeks. Add only missing dates; do not replace a published post or silently duplicate one. The separate conversation-and-growth brief remains research, drafting and read-only monitoring. No comment, like, repost or message is submitted automatically.
 
@@ -34,6 +34,16 @@ A recurring editorial preparation task should check remote main, preserve any ne
 | Dec 16 | A small release needs a small blast radius | Exposure boundary, stop signal, owner and in-flight behavior |
 | Dec 17 | Read the invoice before the architecture review | Existing article: economic evidence |
 | Dec 18 | Save the reason, then reuse the component | Contract, decision, failure tests and operational handoff |
+| Dec 21 | Start with a request, not a tool | Discovery map for one question and permitted result |
+| Dec 22 | Move the data twice, first on paper | Read and write ownership before, during and after cutover |
+| Dec 23 | An alert needs an action | Business failure, signal, responder and tested runbook |
+| Dec 24 | Give exceptions a return path | Temporary grant, expiry, revocation and refusal evidence |
+| Dec 25 | Make the interface tell the truth | Received, processing and confirmed states tied to backend facts |
+| Dec 28 | Price the second pass | Cost per accepted result across review, retry and handoff |
+| Dec 29 | A second region is not a recovery plan | One operation's data, identity, route and return dependencies |
+| Dec 30 | A join can cross a tenant boundary | Scoped join with a missing tenant key refusing closed |
+| Dec 31 | Put the decision in the calendar | Dated pilot decision with evidence and a continue or repair rule |
+| Jan 1 | Delegation is an authority change | Separate agent permission checked at the action boundary |
 
 ## A connected process, with one stage opened
 
@@ -47,7 +57,7 @@ Use the site's paper, ink and cobalt palette, gold only where the subject is cos
 
 The manifest in `content/infographics/manifest.json` connects each post to its image and meaningful alt text. New notes set `visual_required: true`, so their publishing path must not silently degrade to text if the reviewed asset is missing or its upload fails. The renderer must derive neither claims nor success metrics from a title alone. Review actual image output at full and phone size before enabling publication. Passing layout checks shows that the text fits. It does not show that the design is good.
 
-The infographic rollout began with the November 17 post, which published with the first process-and-zoom design. That image is now a frozen record. The redesigned system applies to the twenty-three prepared posts from November 18 through December 18 that had not published when it was prepared, plus the unscheduled recording companion and a reference exemplar that redraws the logging lesson. The video itself remains unrecorded.
+The infographic rollout began with the November 17 post, which published with the first process-and-zoom design. Published graphics are frozen records. The prepared diagrams now extend through January 1, 2027, plus the unscheduled recording companion and a reference exemplar that redraws the logging lesson. The video itself remains unrecorded.
 
 Past publication receipts and the images that went out with them remain immutable evidence. The renderer will not redraw a published graphic, and preparing an improved asset for a future post does not alter earlier LinkedIn posts.
 
@@ -67,7 +77,7 @@ Changing cadence, format and participation together makes causal attribution dif
 
 ## Acceptance checks
 
-- Every weekday from November 23 through December 18 has exactly one eligible post.
+- Every weekday from December 7 through January 1 has exactly one eligible post; the earlier November 23 through December 4 slots and receipts remain preserved.
 - Historical campaign bounds and the October 26 manual receipt remain unchanged.
 - No weekend publication is enabled.
 - New notes contain no fabricated personal experience, client results or completed recordings.

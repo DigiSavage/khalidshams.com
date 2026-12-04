@@ -19,7 +19,7 @@ Scheduled time: **08:00 America/Phoenix, 15:00 UTC**. GitHub Actions start times
 | Nov 9 to 13 | Price the finished work | Idempotent or it didn't happen | The write you cannot see | A migration is a change of ownership | Recovery needs a clock |
 | Nov 16 to 20 | Change the room and keep the decision | The cost of seeing everything | Change one assumption on purpose | Small models, big boundaries | Hand over the proof |
 
-The original Tuesday/Thursday dates, slugs and all publication receipts are preserved. Upcoming article wording has been reviewed for factual support and distinct teaching value. Eleven series posts fill the original campaign slots; the October 26 manual receipt in `content/linkedin_schedule.json` prevents a duplicate. The original campaign ends November 20. A separate effective base-schedule change starts November 23 and makes all five weekdays eligible for ordinary posts. The prepared continuation covers every weekday through December 18, including the former November 26 gap. See [the ongoing editorial plan](LINKEDIN_EDITORIAL_PLAN.md).
+The original Tuesday/Thursday dates, slugs and all publication receipts are preserved. Upcoming article wording has been reviewed for factual support and distinct teaching value. Eleven series posts fill the original campaign slots; the October 26 manual receipt in `content/linkedin_schedule.json` prevents a duplicate. The original campaign ends November 20. A separate effective base-schedule change starts November 23 and makes all five weekdays eligible for ordinary posts. The prepared continuation covers every weekday through January 1, 2027, including the former November 26 gap. See [the ongoing editorial plan](LINKEDIN_EDITORIAL_PLAN.md).
 
 ## Publishing contract
 

@@ -421,8 +421,8 @@ def frame(c, spec):
     c.text(spec['subtitle'], (72, 246, 1056, 36), size=26, fill=MUTED)
     journey(c, spec); ports(c, spec)
     c.rect((72, 1220, 1056, 88), fill=NAVY, outline=NAVY, width=0, radius=10)
-    c.icon('check', 112, 1264, 38, GOLD_LIGHT)
-    c.label('CHECK IT', (142, 1264), 20, 'mono', GOLD_LIGHT)
+    c.icon('check', 112, 1264, 38, WHITE)
+    c.label('CHECK IT', (142, 1264), 20, 'mono', WHITE)
     c.text(spec['test'], (268, 1229, 836, 70), size=27, family='medium', fill=PAPER, valign='middle')
     c.rect((72, 1318, 1056, 84), fill=PAPER, outline=MUTED, width=2, radius=10, dash=(9, 7))
     c.label('LIMIT', (98, 1360), 20, 'mono', NAVY)
@@ -531,11 +531,11 @@ def gate(c, s):
     """Evidence goes into one question. Two outcomes come out. One rule sits under both."""
     x0, y0, w, h = REGION; mid = x0 + w/2
     c.rect((x0, y0, w, 150), fill=NAVY, outline=NAVY, width=0, radius=14, shadow=True)
-    c.poly([(x0+60, y0+18), (x0+98, y0+56), (x0+60, y0+94), (x0+22, y0+56)], GOLD_LIGHT)
+    c.poly([(x0+60, y0+18), (x0+98, y0+56), (x0+60, y0+94), (x0+22, y0+56)], TINT)
     c.label('?', (x0+60, y0+56), 36, 'bold', NAVY, 'mm')
     c.text(s['question'], (x0+122, y0+12, w-150, 82), size=31, family='bold', fill=PAPER, valign='middle')
-    c.label('DECIDE WITH', (x0+26, y0+121), 18, 'mono', GOLD_LIGHT)
-    c.chips(s['evidence'], x0+166, y0+104, w-190, join='plus', join_color=GOLD_LIGHT, size=22, h=34,
+    c.label('DECIDE WITH', (x0+26, y0+121), 18, 'mono', TINT)
+    c.chips(s['evidence'], x0+166, y0+104, w-190, join='plus', join_color=TINT, size=22, h=34,
             fg=PAPER, bg='#1B3A9E', outline='#4A66C4')
     cardw = 500; cy = y0 + 222; chh = 236
     for i, br in enumerate(s['branches']):
@@ -625,7 +625,7 @@ def hub(c, s):
     c.circle((cx, cy), 124, fill=None, outline=BLUE, width=2)
     c.circle((cx, cy), 110, fill=NAVY)
     c.text(s['center'], (cx-90, cy-60, 180, 66), size=25, family='bold', fill=WHITE, align='center', valign='middle')
-    c.text(s['center_detail'], (cx-84, cy+12, 168, 56), size=21, family='medium', fill=GOLD_LIGHT,
+    c.text(s['center_detail'], (cx-84, cy+12, 168, 56), size=21, family='medium', fill=WHITE,
            align='center', valign='middle')
     for note, ny in zip(s.get('notes', []), (y0+26, y0+h-ch+26)):   # margin notes between the cards
         c.text(note, (x0+cw+16, ny, w-2*cw-32, 124), size=20, family='mono', fill=NAVY, align='center')
