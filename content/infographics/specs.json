@@ -1416,6 +1416,542 @@
           }
         ]
       }
+    },
+    {
+      "slug": "start-with-a-request-not-a-tool",
+      "post": "content/posts/2026-12-21-start-with-a-request-not-a-tool.md",
+      "title": "Start with a request.\nThen choose the tool.",
+      "subtitle": "A discovery map for one answer someone actually needs.",
+      "category": "AI discovery",
+      "layout": "hub",
+      "process": {
+        "focus": "scope",
+        "bring_in": "One synthetic request someone needs answered",
+        "leave_with": "Discovery map + permitted result"
+      },
+      "test": "Remove one connection. Ask whether the assistant should still answer.",
+      "boundary": "A discovery map is not proof that a system is safe to deploy.",
+      "alt": "SHAMS map with Scope enlarged. A synthetic request sits at the center. Four dependencies connect to it: the person asking, the authoritative record, permission to see it, and the permitted result. Each connection is marked as needed. Remove one and ask whether the assistant should still answer. Evidence in: one synthetic request. Artifact out: a discovery map and permitted result. The map does not prove deployment safety.",
+      "center": "One synthetic request",
+      "center_detail": "What answer is needed?",
+      "tie": "NEEDS",
+      "notes": [
+        "REMOVE ONE CONNECTION",
+        "SHOULD IT STILL ANSWER?"
+      ],
+      "nodes": [
+        {
+          "icon": "person",
+          "title": "Who asks?",
+          "detail": "The person who needs the answer.",
+          "chips": [
+            "Person"
+          ]
+        },
+        {
+          "icon": "database",
+          "title": "Which record?",
+          "detail": "The authoritative source, or missing evidence.",
+          "chips": [
+            "Source",
+            "Missing?"
+          ]
+        },
+        {
+          "icon": "key",
+          "title": "May they see it?",
+          "detail": "Permission for this person and this record.",
+          "chips": [
+            "Authority"
+          ]
+        },
+        {
+          "icon": "target",
+          "title": "What result?",
+          "detail": "Answer, ask a follow-up, hand off or stop.",
+          "chips": [
+            "Answer",
+            "Ask",
+            "Hand off",
+            "Stop"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "move-the-data-twice-on-paper",
+      "post": "content/posts/2026-12-22-move-the-data-twice-on-paper.md",
+      "title": "Move the data twice.\nFirst, on paper.",
+      "subtitle": "Write the owner of reads and writes at every phase.",
+      "category": "Data migration",
+      "layout": "span",
+      "process": {
+        "focus": "anchor",
+        "bring_in": "Synthetic order record + old and new systems",
+        "leave_with": "Phase table + cutover decision"
+      },
+      "test": "Change one synthetic record just before and after cutover. Decide which version wins.",
+      "boundary": "The exercise does not establish that a live dataset migrated correctly.",
+      "alt": "SHAMS map with Anchor enlarged into a time span for one synthetic order record and two systems. Before cutover, the old system owns reads, writes and corrections while a copy proves parity. At cutover, authority moves to the new system. After cutover, reconcile any writes accepted by both systems. A coral marker marks the authority change; a code rollback does not reverse writes in the new home. Evidence in: synthetic record and both systems. Artifact out: phase table and cutover decision. This is not proof of a live migration.",
+      "span": "ONE RECORD, TWO SYSTEMS",
+      "marker": {
+        "after": 1,
+        "label": "AUTHORITY MOVED"
+      },
+      "phases": [
+        {
+          "label": "BEFORE",
+          "icon": "database",
+          "title": "Old system owns writes",
+          "detail": "Copy while the old system stays authoritative.",
+          "chips": [
+            "Owner",
+            "Parity"
+          ]
+        },
+        {
+          "label": "CUTOVER",
+          "icon": "branch",
+          "title": "Change the authority",
+          "detail": "Name who may read, write and correct.",
+          "chips": [
+            "Writes",
+            "Stop"
+          ]
+        },
+        {
+          "label": "AFTER",
+          "icon": "refresh",
+          "title": "Reconcile the versions",
+          "detail": "Which version wins if both accepted a write?",
+          "chips": [
+            "Winner",
+            "Repair"
+          ]
+        }
+      ],
+      "rule": "A CODE ROLLBACK DOES NOT REVERSE NEW WRITES"
+    },
+    {
+      "slug": "an-alert-needs-an-action",
+      "post": "content/posts/2026-12-23-an-alert-needs-an-action.md",
+      "title": "An alert needs\nan action.",
+      "subtitle": "A red number earns attention when a responder can decide.",
+      "category": "Operational response",
+      "layout": "gate",
+      "process": {
+        "focus": "sustain",
+        "bring_in": "Business failure + signal + responder",
+        "leave_with": "Response contract + tested runbook"
+      },
+      "test": "Trigger a synthetic failure. Have another person follow the runbook and record their decision.",
+      "boundary": "One rehearsal does not prove production coverage.",
+      "alt": "SHAMS map with Sustain enlarged into a decision gate. The question is whether the responder can confirm the business failure using the outcome, signal, owner and permitted action. If confirmed, follow the runbook and take only an allowed action. If inconclusive, investigate before repair. The rule beneath both paths is to prove the failure before acting. Evidence in: business failure, signal and responder. Artifact out: response contract and tested runbook. One rehearsal does not prove production coverage.",
+      "question": "Can the responder confirm the business failure?",
+      "evidence": [
+        "Business outcome",
+        "Signal",
+        "Responder",
+        "Allowed action"
+      ],
+      "branches": [
+        {
+          "label": "CONFIRMED",
+          "tone": "go",
+          "title": "Follow the runbook",
+          "detail": "Inspect the result and take a permitted action.",
+          "chips": [
+            "Owner",
+            "Allowed action"
+          ]
+        },
+        {
+          "label": "INCONCLUSIVE",
+          "tone": "stop",
+          "title": "Investigate first",
+          "detail": "Do not repair from a red number alone.",
+          "chips": [
+            "Missing evidence",
+            "No blind repair"
+          ]
+        }
+      ],
+      "rule": "Prove the failure before taking the action.",
+      "rule_label": "RESPONSE RULE",
+      "rule_icon": "target"
+    },
+    {
+      "slug": "give-exceptions-a-return-path",
+      "post": "content/posts/2026-12-24-give-exceptions-a-return-path.md",
+      "title": "An exception needs\na return path.",
+      "subtitle": "Temporary access should leave evidence when it ends.",
+      "category": "Security exceptions",
+      "layout": "ledger",
+      "process": {
+        "focus": "harden",
+        "bring_in": "One synthetic access exception + grant",
+        "leave_with": "Revocation record + named owner"
+      },
+      "test": "Expire a synthetic grant, then attempt the same write. Verify refusal and an owner record.",
+      "boundary": "A ledger does not revoke access. The enforcement path must be tested.",
+      "alt": "SHAMS map with Harden enlarged into a four-row exception ledger. Each row connects a requirement to a control and proof: request to reason and owner, scope to narrow permission, expiry to a dated end, revocation to a refused write and owner record. Review the ledger before renewal. Evidence in: one synthetic exception and grant. Artifact out: revocation record and named owner. The ledger alone cannot revoke access.",
+      "columns": [
+        "REQUIREMENT",
+        "CONTROL",
+        "PROOF"
+      ],
+      "rows": [
+        {
+          "icon": "doc",
+          "subject": "Request",
+          "action": "Record reason and owner",
+          "evidence": "Named owner"
+        },
+        {
+          "icon": "key",
+          "subject": "Scope",
+          "action": "Grant only the narrow permission",
+          "evidence": "Exact scope"
+        },
+        {
+          "icon": "clock",
+          "subject": "Expiry",
+          "action": "Set an end date",
+          "evidence": "Expired grant"
+        },
+        {
+          "icon": "lock",
+          "subject": "Revocation",
+          "action": "Attempt the same write",
+          "evidence": "Refusal + owner record"
+        }
+      ],
+      "rule": "Review the record before renewing anything.",
+      "mark": "check"
+    },
+    {
+      "slug": "make-the-interface-tell-the-truth",
+      "post": "content/posts/2026-12-25-make-the-interface-tell-the-truth.md",
+      "title": "Make the interface\ntell the truth.",
+      "subtitle": "Match every success label to a backend fact.",
+      "category": "Product contract",
+      "layout": "route",
+      "process": {
+        "focus": "anchor",
+        "bring_in": "Synthetic request + backend state contract",
+        "leave_with": "State labels + receipt rule"
+      },
+      "test": "Ask another person what happened at each state. If queued reads as completed, change the label.",
+      "boundary": "A sketch can validate comprehension. It cannot make a backend promise true.",
+      "alt": "SHAMS map with Anchor enlarged into a four-step successful route. A click submits the request. An accepted state records receipt, but not completion. Processing says work has started. Confirmed means the external effect has evidence and a receipt where one exists. Links name how one state leads to the next. Failure and unknown states need their own labels outside this success route. Evidence in: synthetic request and backend state contract. Artifact out: state labels and receipt rule. A sketch cannot make the backend promise true.",
+      "steps": [
+        {
+          "icon": "person",
+          "title": "Click",
+          "detail": "Submit a synthetic request.",
+          "chips": [
+            "Intent"
+          ],
+          "link": "RECEIVED AS"
+        },
+        {
+          "icon": "doc",
+          "title": "Accepted",
+          "detail": "The request was received, not completed.",
+          "chips": [
+            "Receipt"
+          ],
+          "link": "WORK BEGINS"
+        },
+        {
+          "icon": "gear",
+          "title": "Processing",
+          "detail": "The system started the work.",
+          "chips": [
+            "In progress"
+          ],
+          "link": "PROVED BY"
+        },
+        {
+          "icon": "check",
+          "title": "Confirmed",
+          "detail": "Show the effect and a receipt when one exists.",
+          "chips": [
+            "Result",
+            "Receipt"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "price-the-second-pass",
+      "post": "content/posts/2026-12-28-price-the-second-pass.md",
+      "title": "Price the second pass.\nCount the whole result.",
+      "subtitle": "A cheap first answer can lead to an expensive accepted one.",
+      "category": "AI economics",
+      "layout": "ledger",
+      "process": {
+        "focus": "measure",
+        "bring_in": "One narrow synthetic task + two candidate paths",
+        "leave_with": "Cost worksheet + assumptions"
+      },
+      "test": "Compare two synthetic paths using accepted result, retries, reviewer time and handoff.",
+      "boundary": "A synthetic run does not establish production economics.",
+      "alt": "SHAMS map with Measure enlarged into a gold four-row cost ledger. Each row pairs a step with an action and evidence: draft with first answer, human check with reviewer time, correction with retries, escalation with handoff. Compare two candidate paths by cost per accepted outcome. Evidence in: one narrow synthetic task and two paths. Artifact out: cost worksheet and assumptions. Synthetic results do not establish production economics.",
+      "tone": "cost",
+      "columns": [
+        "STEP",
+        "COUNT",
+        "EVIDENCE"
+      ],
+      "rows": [
+        {
+          "icon": "gear",
+          "subject": "Draft",
+          "action": "Record first answer",
+          "evidence": "Candidate path"
+        },
+        {
+          "icon": "person",
+          "subject": "Human check",
+          "action": "Record review time",
+          "evidence": "Accepted result"
+        },
+        {
+          "icon": "refresh",
+          "subject": "Correction",
+          "action": "Count retries",
+          "evidence": "Reworked answer"
+        },
+        {
+          "icon": "branch",
+          "subject": "Escalation",
+          "action": "Record handoff",
+          "evidence": "Review owner"
+        }
+      ],
+      "rule": "Compare cost per accepted outcome, not per call.",
+      "mark": "coin"
+    },
+    {
+      "slug": "a-second-region-is-not-a-recovery-plan",
+      "post": "content/posts/2026-12-29-a-second-region-is-not-a-recovery-plan.md",
+      "title": "A second region\nis not a recovery plan.",
+      "subtitle": "Draw one operation and what it still depends on.",
+      "category": "Cloud recovery",
+      "layout": "hub",
+      "process": {
+        "focus": "sustain",
+        "bring_in": "One business operation + synthetic outage",
+        "leave_with": "Dependency map + rehearsal log"
+      },
+      "test": "Isolate the primary region in a synthetic outage. Try the operation from recovery.",
+      "boundary": "One rehearsal does not guarantee recovery from every failure.",
+      "alt": "SHAMS map with Sustain enlarged into a dependency hub. One business operation sits at the center and needs four connected pieces: usable data, current identity, a traffic route, and an operator who decides when to return. A synthetic outage tests the recovery side. Evidence in: business operation and outage scenario. Artifact out: dependency map and rehearsal log. One rehearsal does not guarantee recovery from every failure.",
+      "center": "One operation",
+      "center_detail": "What must continue?",
+      "tie": "NEEDS",
+      "nodes": [
+        {
+          "icon": "database",
+          "title": "Usable record",
+          "detail": "Is the data current enough?",
+          "chips": [
+            "Data"
+          ]
+        },
+        {
+          "icon": "key",
+          "title": "Current identity",
+          "detail": "Can the account still authorize?",
+          "chips": [
+            "Access"
+          ]
+        },
+        {
+          "icon": "network",
+          "title": "Traffic route",
+          "detail": "Can requests reach recovery?",
+          "chips": [
+            "Route"
+          ]
+        },
+        {
+          "icon": "person",
+          "title": "Return owner",
+          "detail": "Who confirms traffic may return?",
+          "chips": [
+            "Decision"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "a-join-can-cross-a-tenant-boundary",
+      "post": "content/posts/2026-12-30-a-join-can-cross-a-tenant-boundary.md",
+      "title": "A join can cross\na tenant boundary.",
+      "subtitle": "The tenant filter must survive the join.",
+      "category": "Tenant isolation",
+      "layout": "gate",
+      "process": {
+        "focus": "harden",
+        "bring_in": "Synthetic records for two tenants + join query",
+        "leave_with": "Join contract + negative test"
+      },
+      "test": "Use matching names across two tenants. Remove the tenant key and verify refusal.",
+      "boundary": "One synthetic case cannot certify every path.",
+      "alt": "SHAMS map with Harden enlarged into a decision gate. A join is evaluated using tenant key, filter location and match rule. With current tenant scope, return only the permitted tenant's rows, counts and summary. With a missing key, refuse the request rather than returning an all-tenant result. Evidence in: synthetic records for two tenants and the join query. Artifact out: join contract and negative test. One case cannot certify all paths.",
+      "question": "Is tenant scope enforced at the join?",
+      "evidence": [
+        "Tenant key",
+        "Filter location",
+        "Match rule"
+      ],
+      "branches": [
+        {
+          "label": "SCOPED",
+          "tone": "go",
+          "title": "Return permitted data",
+          "detail": "Only this tenant's rows, counts and summary.",
+          "chips": [
+            "Tenant ID",
+            "Result"
+          ]
+        },
+        {
+          "label": "KEY MISSING",
+          "tone": "stop",
+          "title": "Refuse the request",
+          "detail": "Never turn absence into all-tenant access.",
+          "chips": [
+            "No key",
+            "No result"
+          ]
+        }
+      ],
+      "rule": "A missing tenant key is a refusal, not a wildcard.",
+      "rule_label": "JOIN RULE",
+      "rule_icon": "shield"
+    },
+    {
+      "slug": "put-the-decision-in-the-calendar",
+      "post": "content/posts/2026-12-31-put-the-decision-in-the-calendar.md",
+      "title": "Put the decision\nin the calendar.",
+      "subtitle": "A review date needs evidence and a rule.",
+      "category": "Pilot decisions",
+      "layout": "lanes",
+      "process": {
+        "focus": "scope",
+        "bring_in": "One synthetic initiative + accepted outcome",
+        "leave_with": "Dated decision card + next action"
+      },
+      "test": "Record the continue-or-repair rule before seeing the synthetic assistant demo.",
+      "boundary": "A decision card cannot predict demand.",
+      "alt": "SHAMS map with Scope enlarged into two lanes for one synthetic initiative. The solid evidence lane names the accepted outcome, sets a review date and records observable proof. The dashed boundary lane marks what remains unknown: untrusted sources, missing decision owner and the cost of waiting. Both meet in a gold decision about whether to continue or repair the foundation. Evidence in: one initiative and accepted outcome. Artifact out: dated decision card and next action. The card cannot predict demand.",
+      "source": {
+        "icon": "target",
+        "title": "One initiative",
+        "detail": "What outcome would justify continuing?"
+      },
+      "primary": {
+        "label": "EVIDENCE TO CONTINUE",
+        "steps": [
+          {
+            "icon": "target",
+            "title": "Name the outcome",
+            "ask": "What must be observable?",
+            "chips": [
+              "Accepted result"
+            ]
+          },
+          {
+            "icon": "calendar",
+            "title": "Set the review date",
+            "ask": "When will the owner decide?",
+            "chips": [
+              "Date",
+              "Owner"
+            ]
+          },
+          {
+            "icon": "doc",
+            "title": "Record the proof",
+            "ask": "Can reviewers identify the source?",
+            "chips": [
+              "Evidence",
+              "Next action"
+            ]
+          }
+        ]
+      },
+      "aside": {
+        "label": "BOUNDARY ON THE CLAIM",
+        "title": "Do not extend on polish.",
+        "rule": "Repair the foundation first.",
+        "items": [
+          {
+            "icon": "search",
+            "text": "Untrusted source",
+            "ask": "Which answer lacks support?"
+          },
+          {
+            "icon": "person",
+            "text": "No decision owner",
+            "ask": "Who may choose?"
+          },
+          {
+            "icon": "coin",
+            "text": "Cost of waiting",
+            "ask": "What does delay cost?"
+          }
+        ]
+      },
+      "outcome": {
+        "icon": "coin",
+        "title": "Continue or repair",
+        "detail": "Decide using evidence, not the demo.",
+        "chips": [
+          "Rule",
+          "Review date",
+          "Next action"
+        ]
+      }
+    },
+    {
+      "slug": "delegation-is-an-authority-change",
+      "post": "content/posts/2027-01-01-delegation-is-an-authority-change.md",
+      "title": "Delegation is\nan authority change.",
+      "subtitle": "A second agent must earn permission for its own action.",
+      "category": "Agent delegation",
+      "layout": "binding",
+      "process": {
+        "focus": "harden",
+        "bring_in": "Synthetic ticket + approval for Agent A",
+        "leave_with": "Delegation contract + refusal result"
+      },
+      "test": "Remove B's permission after queuing a synthetic credit. Verify refusal and a receipt.",
+      "boundary": "One handoff test does not prove every route in an agent system.",
+      "alt": "SHAMS map with Harden enlarged into two documents. The first is Agent A's approved read of a synthetic support ticket. The second proposes Agent B issuing a credit. A person's approval seal belongs only to A's read, and a dashed coral line shows that it cannot transfer to B. The action stops until B has current permission. Evidence in: ticket and approval for A. Artifact out: delegation contract and refusal result. One handoff test does not cover every route.",
+      "example_label": "SYNTHETIC SUPPORT REQUEST",
+      "versions": [
+        {
+          "tag": "A · APPROVED",
+          "amount": "READ",
+          "detail": "Ticket access reviewed"
+        },
+        {
+          "tag": "B · PROPOSED",
+          "amount": "CREDIT",
+          "detail": "Different action and identity"
+        }
+      ],
+      "change": "DELEGATE TO B",
+      "seal": "APPROVED",
+      "block": "APPROVAL DOES NOT TRANSFER",
+      "stop": {
+        "title": "Stop: B needs current permission.",
+        "detail": "Queued action refused · owner gets a receipt"
+      }
     }
   ]
 }

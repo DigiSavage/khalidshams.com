@@ -2,7 +2,7 @@
 
 These are deliberately authored diagrams, not automatically summarized claims. Each one is a focused view into a larger method: the whole SHAMS map stays visible, one move is opened, and the opened move is drawn as the relationship it actually is. They use the site palette and bundled IBM Plex typefaces. Examples and proposed tests do not imply measured production results, and a well-made graphic is not a promise of reach.
 
-The collection covers every prepared post from November 17 through December 18, 2026, plus two standalone visuals with no scheduled post: the synthetic approval graphic used by the private recording set, and the reference exemplar for this design system.
+The collection covers every prepared post from November 17, 2026, through January 1, 2027, plus two standalone visuals with no scheduled post: the synthetic approval graphic used by the private recording set, and the reference exemplar for this design system.
 
 ## What a reader should get, in order
 
