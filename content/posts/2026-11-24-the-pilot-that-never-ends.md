@@ -1,11 +1,12 @@
 ---
 title: "The pilot that never ends"
 date: 2026-11-24
-status: approved
+status: published
 visual_required: true
 tag: business-value
 summary: "Pilots don't fail. They just never finish, because nobody wrote down what finished looks like."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7534537954824912896/
+linkedin_published_at: 2026-12-04T01:43:54-07:00
 ---
 
 Most AI pilots don't fail. They just never end.
