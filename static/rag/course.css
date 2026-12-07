@@ -12,6 +12,24 @@
 .rag-graphic-under{border-top:1px dashed #929CA4;margin-top:38px;padding-top:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .rag-graphic-under span{font:clamp(9px,.8vw,12px)/1.45 var(--mono);color:#D5DADE;text-align:center}
 .rag-hero-graphic p{font-size:13px;color:#D5DADE;margin-top:32px}
+.rag-foundations{padding-block:var(--sec-y)}
+.rag-foundations .sec-head h2{font:400 clamp(34px,3.8vw,58px)/1.08 var(--display)}
+.rag-foundations .sec-head .intro{max-width:72ch;margin-top:18px}
+.rag-why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:42px}
+.rag-why-grid>div{min-width:0;border-top:2px solid var(--ink);padding:22px 4px 10px 0}
+.rag-why-grid>div:nth-child(2){border-color:var(--blue)}
+.rag-why-grid>div:nth-child(3){border-color:var(--rag-coral)}
+.rag-why-grid h3{font:400 clamp(23px,2vw,31px)/1.17 var(--display);margin-top:15px;max-width:23ch}
+.rag-why-grid p:last-child{margin-top:14px;max-width:47ch}
+.rag-guide-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:clamp(58px,7vw,105px)}
+.rag-guide-head h3{font:400 clamp(32px,3.5vw,54px)/1.1 var(--display);margin-top:12px}
+.rag-guide-head p:last-child{max-width:65ch;margin-top:13px}
+.rag-guide-actions{display:flex;gap:10px;flex-wrap:wrap;flex:none}
+.rag-guide{margin:28px 0 0;border:1px solid var(--rule);background:#F8F7F4;padding:clamp(10px,2vw,28px)}
+.rag-guide a{display:block;max-width:1050px;margin-inline:auto}
+.rag-guide img{display:block;width:100%;height:auto;box-shadow:0 14px 50px #1821361f}
+.rag-guide figcaption{font:12px/1.5 var(--mono);color:var(--mute);margin:22px auto 0;max-width:1050px}
+.rag-depth-note{max-width:83ch;margin-top:25px;font-size:14px;color:var(--mute)}
 .rag-course-wrap,.rag-lab-wrap{padding-block:var(--sec-y)}
 .rag-course-head{display:grid;grid-template-columns:var(--label-col) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
 .rag-course-head h2,.rag-panel h2,.rag-lab-wrap h2,#takeaway h2,#references h2{font:400 clamp(32px,3.7vw,56px)/1.1 var(--display);max-width:21ch}
@@ -96,6 +114,6 @@
 .rag-production>p{font-size:13px;color:var(--mute);margin-top:26px}
 .rag-references{margin:28px 0 0;padding-left:1.3em;max-width:90ch}
 .rag-references li+li{margin-top:9px}
-@media(max-width:900px){.rag-hero,.rag-lab-grid{grid-template-columns:1fr}.rag-hero-graphic{max-width:720px}.rag-steps{grid-template-columns:repeat(4,minmax(0,1fr))}.rag-steps button:nth-child(5){border-left:1px solid var(--rule)}.rag-two,.rag-three{grid-template-columns:1fr}}
-@media(max-width:600px){.rag-hero{padding-block:48px}.rag-hero h1{font-size:clamp(46px,11vw,68px)}.rag-course-head{grid-template-columns:1fr}.rag-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rag-steps button:nth-child(odd){border-left:1px solid var(--rule)}.rag-graphic-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.rag-graphic-under{grid-template-columns:repeat(2,minmax(0,1fr))}.rag-trace-line{grid-template-columns:1fr;gap:3px}.rag-step-actions .btn{padding:12px 16px}.rag-index-diagram{padding-bottom:5px}}
+@media(max-width:900px){.rag-hero,.rag-lab-grid{grid-template-columns:1fr}.rag-hero-graphic{max-width:720px}.rag-why-grid{grid-template-columns:1fr;gap:15px}.rag-why-grid h3{max-width:none}.rag-guide-head{display:block}.rag-guide-actions{margin-top:25px}.rag-steps{grid-template-columns:repeat(4,minmax(0,1fr))}.rag-steps button:nth-child(5){border-left:1px solid var(--rule)}.rag-two,.rag-three{grid-template-columns:1fr}}
+@media(max-width:600px){.rag-hero{padding-block:48px}.rag-hero h1{font-size:clamp(46px,11vw,68px)}.rag-foundations .sec-head{display:block}.rag-foundations .sec-head>div{margin-top:18px}.rag-guide-actions .btn{width:100%;text-align:center}.rag-guide{padding:8px}.rag-course-head{grid-template-columns:1fr}.rag-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rag-steps button:nth-child(odd){border-left:1px solid var(--rule)}.rag-graphic-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.rag-graphic-under{grid-template-columns:repeat(2,minmax(0,1fr))}.rag-trace-line{grid-template-columns:1fr;gap:3px}.rag-step-actions .btn{padding:12px 16px}.rag-index-diagram{padding-bottom:5px}}
 @media(prefers-reduced-motion:reduce){.rag *{scroll-behavior:auto!important}}

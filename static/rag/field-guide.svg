@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1940" viewBox="0 0 1600 1940" role="img" aria-labelledby="title desc">
+<title id="title">RAG, the complete system in one page</title>
+<desc id="desc">A visual map of why retrieval-augmented generation is used, how approved source documents become an index, how a user request is permission-filtered and grounded, and how evaluation and operations protect the system.</desc>
+<defs>
+  <style>
+    .bg{fill:#F7F7F5}.ink{fill:#0E1012}.muted{fill:#515B62}.blue{fill:#1F45C8}.gold{fill:#86661A}.coral{fill:#A74437}
+    .line{stroke:#C9CDD0;stroke-width:2}.blue-line{stroke:#1F45C8;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',monospace}
+    .small{font-size:20}.mid{font-size:25}.body{font-size:29}.label{font-size:19;font-weight:700;letter-spacing:3px}
+    .card{fill:#FFFFFF;stroke:#D8DAD6;stroke-width:2}.pale{fill:#E9EEFF}.dark{fill:#111719}.stop{fill:#FAEBE7}.sun{fill:#F7EFDA}
+  </style>
+  <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto"><path d="M1 1L12 7 1 13" fill="none" stroke="#1F45C8" stroke-width="2.5"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1940"/>
+<rect x="0" y="0" width="1600" height="18" fill="#1F45C8"/>
+<text class="mono blue label" x="88" y="82">KHALID SHAMS  /  SYSTEM FIELD GUIDE  01</text>
+<text class="serif ink" x="88" y="172" font-size="84">RAG is an evidence system.</text>
+<text class="sans muted body" x="90" y="224">Retrieval-augmented generation gives a model current, permitted source passages</text>
+<text class="sans muted body" x="90" y="263">for this question. The model drafts; the application decides what may be shown.</text>
+<line class="line" x1="88" y1="306" x2="1512" y2="306"/>
+
+<text class="mono blue label" x="88" y="365">WHY IT EXISTS</text>
+<rect class="card" x="88" y="397" width="676" height="228" rx="8"/>
+<rect class="stop" x="88" y="397" width="676" height="12" rx="3"/>
+<text class="sans ink" x="116" y="458" font-size="35" font-weight="700">Without retrieval</text>
+<text class="sans muted mid" x="116" y="503">Question → model's prior knowledge → fluent answer</text>
+<text class="sans muted mid" x="116" y="546">No current source, no permission check, no proof.</text>
+<text class="sans coral small" x="116" y="593">Risk: a convincing answer to the wrong version.</text>
+<rect class="card" x="788" y="397" width="724" height="228" rx="8"/>
+<rect x="788" y="397" width="724" height="12" rx="3" fill="#1F45C8"/>
+<text class="sans ink" x="816" y="458" font-size="35" font-weight="700">With a governed RAG path</text>
+<text class="sans muted mid" x="816" y="503">Question → authorized evidence → cited answer</text>
+<text class="sans muted mid" x="816" y="546">Source version and access are checked at request time.</text>
+<text class="sans blue small" x="816" y="593">When evidence is missing: stop, do not improvise.</text>
+
+<text class="mono blue label" x="88" y="701">A  /  PREPARE THE KNOWLEDGE  ·  BEFORE ANY QUESTION</text>
+<line class="blue-line" x1="120" y1="792" x2="1460" y2="792" marker-end="url(#arrow)"/>
+<rect class="card" x="88" y="738" width="336" height="204" rx="8"/>
+<circle cx="128" cy="780" r="24" fill="#1F45C8"/><text class="mono" x="113" y="787" font-size="21" fill="#fff">01</text>
+<text class="sans ink mid" x="110" y="843" font-weight="700">Own the source</text>
+<text class="sans muted small" x="110" y="879">Owner · rights · version</text>
+<text class="sans muted small" x="110" y="910">ACL · deletion path</text>
+<rect class="card" x="450" y="738" width="336" height="204" rx="8"/>
+<circle cx="490" cy="780" r="24" fill="#1F45C8"/><text class="mono" x="475" y="787" font-size="21" fill="#fff">02</text>
+<text class="sans ink mid" x="472" y="843" font-weight="700">Extract &amp; split</text>
+<text class="sans muted small" x="472" y="879">Text, tables, headings</text>
+<text class="sans muted small" x="472" y="910">Clause + exception</text>
+<rect class="card" x="812" y="738" width="336" height="204" rx="8"/>
+<circle cx="852" cy="780" r="24" fill="#1F45C8"/><text class="mono" x="837" y="787" font-size="21" fill="#fff">03</text>
+<text class="sans ink mid" x="834" y="843" font-weight="700">Index two ways</text>
+<text class="sans muted small" x="834" y="879">Exact terms + vectors</text>
+<text class="sans muted small" x="834" y="910">Source IDs + ACL fields</text>
+<rect class="card" x="1174" y="738" width="338" height="204" rx="8"/>
+<circle cx="1214" cy="780" r="24" fill="#1F45C8"/><text class="mono" x="1199" y="787" font-size="21" fill="#fff">04</text>
+<text class="sans ink mid" x="1196" y="843" font-weight="700">Keep it current</text>
+<text class="sans muted small" x="1196" y="879">Reindex on change</text>
+<text class="sans muted small" x="1196" y="910">Revoke + delete copies</text>
+<text class="sans coral small" x="88" y="986">Failure exercise: change a policy, keep the old index, and ask the same question again.</text>
+
+<text class="mono blue label" x="88" y="1066">B  /  ANSWER ONE REQUEST  ·  EVERY TIME</text>
+<line class="blue-line" x1="120" y1="1158" x2="1460" y2="1158" marker-end="url(#arrow)"/>
+<rect class="card" x="88" y="1102" width="336" height="219" rx="8"/>
+<circle cx="128" cy="1144" r="24" fill="#1F45C8"/><text class="mono" x="113" y="1151" font-size="21" fill="#fff">05</text>
+<text class="sans ink mid" x="110" y="1209" font-weight="700">Resolve identity</text>
+<text class="sans muted small" x="110" y="1245">Server trusts session,</text>
+<text class="sans muted small" x="110" y="1276">not query parameters.</text>
+<rect class="card" x="450" y="1102" width="336" height="219" rx="8"/>
+<circle cx="490" cy="1144" r="24" fill="#1F45C8"/><text class="mono" x="475" y="1151" font-size="21" fill="#fff">06</text>
+<text class="sans ink mid" x="472" y="1209" font-weight="700">Filter &amp; retrieve</text>
+<text class="sans muted small" x="472" y="1245">Tenant + document ACL</text>
+<text class="sans muted small" x="472" y="1276">Hybrid search · rerank</text>
+<rect class="card" x="812" y="1102" width="336" height="219" rx="8"/>
+<circle cx="852" cy="1144" r="24" fill="#1F45C8"/><text class="mono" x="837" y="1151" font-size="21" fill="#fff">07</text>
+<text class="sans ink mid" x="834" y="1209" font-weight="700">Build evidence</text>
+<text class="sans muted small" x="834" y="1245">Passages + citations</text>
+<text class="sans muted small" x="834" y="1276">Untrusted text stays data</text>
+<rect class="dark" x="1174" y="1102" width="338" height="219" rx="8"/>
+<circle cx="1214" cy="1144" r="24" fill="#B8C5FF"/><text class="mono" x="1199" y="1151" font-size="21" fill="#111719">08</text>
+<text class="sans" x="1196" y="1209" font-size="25" font-weight="700" fill="#fff">Answer or abstain</text>
+<text class="sans small" x="1196" y="1245" fill="#D9DEE3">Draft, verify citations,</text>
+<text class="sans small" x="1196" y="1276" fill="#D9DEE3">show limits or stop.</text>
+<text class="sans coral small" x="88" y="1365">Failure exercise: ask as an employee for a finance-only rule. Ranking cannot grant access.</text>
+
+<text class="mono blue label" x="88" y="1444">C  /  PROVE IT WORKS  ·  BEFORE AND AFTER RELEASE</text>
+<rect class="pale" x="88" y="1480" width="1424" height="232" rx="8"/>
+<text class="sans ink" x="119" y="1534" font-size="31" font-weight="700">The evaluation loop crosses the whole system.</text>
+<text class="sans muted mid" x="119" y="1581">Test expected source IDs, permissions, freshness, grounded claims and abstention.</text>
+<text class="sans muted mid" x="119" y="1621">Track retrieval misses, citation errors, index lag, latency and cost per accepted answer.</text>
+<text class="sans blue mid" x="119" y="1671">Release → observe → find failure → change one component → rerun the fixed cases.</text>
+<line class="line" x1="88" y1="1751" x2="1512" y2="1751"/>
+<text class="mono gold label" x="88" y="1808">THE LINE TO REMEMBER</text>
+<text class="serif ink" x="88" y="1870" font-size="53">Retrieve facts. Enforce authority. Verify the answer.</text>
+<text class="mono muted small" x="1165" y="1910">khalidshams.com/learn/rag-system/</text>
+</svg>
