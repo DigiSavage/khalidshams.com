@@ -14,7 +14,7 @@ class RagCourseIntegration(unittest.TestCase):
         self.assertIn("https://khalidshams.com/learn/rag-system/", (ROOT / "dist/sitemap.xml").read_text())
         self.assertIn("/learn/rag-system/", (ROOT / "dist/search.json").read_text())
         self.assertIn("/learn/rag-system/", (ROOT / "dist/learn/index.html").read_text())
-        self.assertEqual((ROOT / "templates/masthead.html").read_text().count('href="/learn/rag-system/"'), 2)
+        self.assertEqual((ROOT / "templates/masthead.html").read_text().count('href="/learn/rag-system/"'), 3)
 
     def test_field_guide_is_linked_and_accessible(self):
         page = (ROOT / "dist/learn/rag-system/index.html").read_text()
