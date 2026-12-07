@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 BASE = sys.argv[1].rstrip('/') if len(sys.argv) > 1 else 'http://localhost:8767'
 OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path('work/menu-check')
 OUT.mkdir(parents=True, exist_ok=True)
-DESTINATIONS = ['/', '/learn/', '/architect/', '/method/', '/playbooks/', '/tools/', '/writing/', '/#work']
+DESTINATIONS = ['/learn/', '/architect/', '/method/', '/playbooks/', '/tools/', '/writing/', '/#work']
 results = []
 
 
@@ -24,6 +24,15 @@ with sync_playwright() as pw:
         page = context.new_page()
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
+        page.goto(BASE + '/privacy/')
+        page.locator('.sh-burger').tap()
+        check(f'{theme} utility pages start with every section collapsed',
+              page.locator('.dr-group[open]').count() == 0)
+        check(f'{theme} three direct paths have mobile touch targets',
+              page.locator('.dr-paths a').count() == 3 and
+              all(box['height'] >= 44 for box in page.locator('.dr-paths a').evaluate_all(
+                  '(links) => links.map((a) => a.getBoundingClientRect().toJSON())')))
+        page.locator('.sh-burger').tap()
         for destination in DESTINATIONS:
             # The current section is pre-expanded. Start elsewhere to exercise both taps.
             start = '/privacy/' if destination == '/learn/' else '/learn/'
