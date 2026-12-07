@@ -29,5 +29,20 @@ class RagCourseIntegration(unittest.TestCase):
         self.assertIsNotNone(root.find("svg:title", ns))
         self.assertIsNotNone(root.find("svg:desc", ns))
 
+    def test_azure_workshop_is_integrated_with_source_guides_and_proof_gates(self):
+        page = (ROOT / "dist/learn/rag-system/index.html").read_text()
+        self.assertIn('id="azure-build"', page)
+        self.assertIn('href="/rag/workshop.css"', page)
+        self.assertIn('src="/rag/workshop.js"', page)
+        self.assertIn('value="knowledge"', page)
+        self.assertIn('value="status"', page)
+        self.assertIn('data-ws-check="mcp"', page)
+        self.assertIn('https://learn.microsoft.com/azure/foundry/mcp/build-your-own-mcp-server', page)
+        self.assertIn('https://learn.microsoft.com/azure/search/search-document-level-access-overview', page)
+        self.assertEqual(page.count('data-ws-step="'), 8)
+        self.assertEqual(page.count('data-ws-check="'), 8)
+        self.assertTrue((ROOT / "dist/rag/workshop.css").is_file())
+        self.assertTrue((ROOT / "dist/rag/workshop.js").is_file())
+
 if __name__ == "__main__":
     unittest.main()
