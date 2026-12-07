@@ -451,7 +451,8 @@ def build():
         canonical=f"{SITE}/learn/agent-concepts/"), encoding="utf-8")
 
     # ---- RAG system course: deterministic browser lab with a visible build path
-    rag_body = fill(tpl("rag_system.html"), MASTHEAD=masthead, FOOTER=footer)
+    rag_body = fill(tpl("rag_system.html"), MASTHEAD=masthead, FOOTER=footer,
+                    WORKSHOP=tpl("rag_azure_workshop.html"))
     rag_dir = DIST / "learn" / "rag-system"
     rag_dir.mkdir(parents=True, exist_ok=True)
     (rag_dir / "index.html").write_text(page(rag_body,
