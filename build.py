@@ -433,7 +433,7 @@ def build():
 """, encoding="utf-8")
 
     # ---- sitemap + robots
-    urls = ([f"{SITE}/", f"{SITE}/illustrated/", f"{SITE}/learn/", f"{SITE}/learn/agent-concepts/", f"{SITE}/learn/atlas/", f"{SITE}/learn/atlas/how-models-are-made/", f"{SITE}/architect/", f"{SITE}{enterprise_build.ROUTE}", f"{SITE}/method/", f"{SITE}{engagement_build.ROUTE}", f"{SITE}/playbooks/", f"{SITE}/contact/"]
+    urls = ([f"{SITE}/", f"{SITE}/illustrated/", f"{SITE}/learn/", f"{SITE}/learn/rag-system/", f"{SITE}/learn/agent-concepts/", f"{SITE}/learn/atlas/", f"{SITE}/learn/atlas/how-models-are-made/", f"{SITE}/architect/", f"{SITE}{enterprise_build.ROUTE}", f"{SITE}/method/", f"{SITE}{engagement_build.ROUTE}", f"{SITE}/playbooks/", f"{SITE}/contact/"]
             + [f"{SITE}/learn/paths/{x['id']}/" for x in learn_build.load()[1]["paths"]] + [f"{SITE}/learn/ideas/{x['id']}/" for x in learn_build.load()[0]["ideas"]] + [pb.abs_url for pb in load_playbooks()]
             + [f"{SITE}/tools/"] + [f"{SITE}/tools/{t['slug']}/" for t in TOOLS]
             + [f"{SITE}/writing/"] + [p.abs_url for p in live])
@@ -449,6 +449,15 @@ def build():
         title="Nine concepts, one build · Learn AI · Khalid Shams",
         description="Explore harness, memory and state, RAG, MCP, skills, guardrails, evals, A2A and multi-agent systems in one connected architecture. Choose a concept to see where it fits.",
         canonical=f"{SITE}/learn/agent-concepts/"), encoding="utf-8")
+
+    # ---- RAG system course: deterministic browser lab with a visible build path
+    rag_body = fill(tpl("rag_system.html"), MASTHEAD=masthead, FOOTER=footer)
+    rag_dir = DIST / "learn" / "rag-system"
+    rag_dir.mkdir(parents=True, exist_ok=True)
+    (rag_dir / "index.html").write_text(page(rag_body,
+        title="Build a RAG system · Learn AI · Khalid Shams",
+        description="Build a retrieval-augmented generation system end to end. Inspect sources, chunking, authorized retrieval, citations, evaluation and recovery in an interactive teaching lab.",
+        canonical=f"{SITE}/learn/rag-system/"), encoding="utf-8")
 
     # ---- method page
     mp = fill(tpl("method.html"), MASTHEAD=masthead, FOOTER=footer,
@@ -554,7 +563,7 @@ def build():
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
 
     # ---- search index
-    pages = [("/", DIST / "index.html"), ("/learn/", DIST / "learn" / "index.html"), ("/learn/atlas/", DIST / "learn" / "atlas" / "index.html"), ("/learn/atlas/how-models-are-made/", DIST / "learn" / "atlas" / "how-models-are-made" / "index.html"), ("/architect/", DIST / "architect" / "index.html"), ("/method/", DIST / "method" / "index.html")] + \
+    pages = [("/", DIST / "index.html"), ("/learn/", DIST / "learn" / "index.html"), ("/learn/rag-system/", rag_dir / "index.html"), ("/learn/atlas/", DIST / "learn" / "atlas" / "index.html"), ("/learn/atlas/how-models-are-made/", DIST / "learn" / "atlas" / "how-models-are-made" / "index.html"), ("/architect/", DIST / "architect" / "index.html"), ("/method/", DIST / "method" / "index.html")] + \
             [(f"/learn/paths/{x['id']}/", DIST / "learn" / "paths" / x["id"] / "index.html") for x in lpaths["paths"]] + [
              ("/playbooks/", DIST / "playbooks" / "index.html")] + [(pb.url, DIST / "playbooks" / pb.slug / "index.html") for pb in pbs] + \
             [("/tools/", DIST / "tools" / "index.html")] + [(f"/tools/{t['slug']}/", DIST / "tools" / t["slug"] / "index.html") for t in TOOLS] + \
