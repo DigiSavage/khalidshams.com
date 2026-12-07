@@ -44,5 +44,15 @@ class RagCourseIntegration(unittest.TestCase):
         self.assertTrue((ROOT / "dist/rag/workshop.css").is_file())
         self.assertTrue((ROOT / "dist/rag/workshop.js").is_file())
 
+    def test_screen_walk_has_eight_configuration_views_and_source_links(self):
+        page = (ROOT / "dist/learn/rag-system/index.html").read_text()
+        self.assertIn('id="azure-screen-walk"', page)
+        self.assertEqual(page.count('class="rag-screen-map"'), 8)
+        self.assertIn('These are original screen maps, not Azure screenshots', page)
+        self.assertIn('Import data', page)
+        self.assertIn('/runtime/webhooks/mcp', page)
+        self.assertIn('https://learn.microsoft.com/azure/app-service/configure-authentication-provider-aad', page)
+        self.assertNotIn('{{SCREEN_WALK}}', page)
+
 if __name__ == "__main__":
     unittest.main()
