@@ -1,11 +1,12 @@
 ---
 title: "The fallback needs a smaller promise"
 date: 2026-11-25
-status: approved
+status: published
 tag: reliability
 summary: "A degraded mode should state which outcomes remain possible and which actions must stop."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7535916366088839169/
 visual_required: true
+linkedin_published_at: 2026-12-07T21:01:12-07:00
 ---
 
 "We have a fallback" leaves a surprisingly large amount of architecture unspecified.
