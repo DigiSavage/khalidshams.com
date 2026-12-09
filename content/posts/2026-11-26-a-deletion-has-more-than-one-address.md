@@ -1,11 +1,12 @@
 ---
 title: "A deletion has more than one address"
 date: 2026-11-26
-status: approved
+status: published
 tag: data
 summary: "Trace deletion across the copies a system creates, with explicit retention exceptions and verification."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7536236200144158721/
 visual_required: true
+linkedin_published_at: 2026-12-08T18:12:07-07:00
 ---
 
 Deleting a row can leave a remarkably well-connected ghost.
