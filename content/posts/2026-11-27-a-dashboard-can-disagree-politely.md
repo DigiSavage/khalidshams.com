@@ -1,11 +1,12 @@
 ---
 title: "A dashboard can disagree politely"
 date: 2026-11-27
-status: approved
+status: published
 tag: data
 summary: "Compare business definitions before treating two different numbers as a data-pipeline failure."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7536664130880045056/
 visual_required: true
+linkedin_published_at: 2026-12-09T22:32:33-07:00
 ---
 
 Two dashboards show different revenue. Both queries run successfully.
