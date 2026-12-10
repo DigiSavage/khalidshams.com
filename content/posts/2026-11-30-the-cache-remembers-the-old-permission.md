@@ -1,11 +1,12 @@
 ---
 title: "The cache remembers the old permission"
 date: 2026-11-30
-status: approved
+status: published
 tag: security
 summary: "Cached content must remain subject to current access rules at the point it is served."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7536809574948044801/
 visual_required: true
+linkedin_published_at: 2026-12-10T08:10:30-07:00
 ---
 
 The answer is cached. The employee's access changed.
