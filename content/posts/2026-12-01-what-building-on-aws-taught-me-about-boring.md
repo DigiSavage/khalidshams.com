@@ -1,11 +1,12 @@
 ---
 title: "What building on AWS taught me about boring"
 date: 2026-12-01
-status: approved
+status: published
 visual_required: true
 tag: engineering
 summary: "A restore rehearsal checks whether recovered data can support a usable service, not just whether a backup job ran."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7537171999220195328/
+linkedin_published_at: 2026-12-11T08:10:39-07:00
 ---
 
 I build on AWS. One question I want every platform to answer is wonderfully unglamorous:
