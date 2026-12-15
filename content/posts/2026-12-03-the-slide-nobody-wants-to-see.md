@@ -1,11 +1,12 @@
 ---
 title: "The slide nobody wants to see"
 date: 2026-12-03
-status: approved
+status: published
 visual_required: true
 tag: business-value
 summary: "A dependency map becomes useful when it identifies owners, unknowns and the consequence of one missing dependency."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7538621608060715008/
+linkedin_published_at: 2026-12-15T08:10:53-07:00
 ---
 
 The uncomfortable slide in an assessment is often the dependency map.
