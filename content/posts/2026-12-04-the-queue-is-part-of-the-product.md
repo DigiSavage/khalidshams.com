@@ -1,11 +1,12 @@
 ---
 title: "The queue is part of the product"
 date: 2026-12-04
-status: approved
+status: published
 tag: reliability
 summary: "A task deadline includes waiting, execution and review, so queued work needs age and expiry controls."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7538983211939381249/
 visual_required: true
+linkedin_published_at: 2026-12-16T08:07:45-07:00
 ---
 
 The model responds quickly. The task spends most of its life waiting.
