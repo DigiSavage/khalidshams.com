@@ -1,11 +1,12 @@
 ---
 title: "Rent the capability. Keep the exit."
 date: 2026-12-07
-status: approved
+status: published
 tag: business-value
 summary: "Evaluate buy-versus-build choices with a small export and replacement exercise."
-linkedin_url:
+linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7539345732571500544/
 visual_required: true
+linkedin_published_at: 2026-12-17T08:08:17-07:00
 ---
 
 Buying a capability can be the right architectural decision.
